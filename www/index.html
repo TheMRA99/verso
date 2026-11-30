@@ -363,6 +363,10 @@
     /* ===== FLOATING LABEL EFFECT ===== */
     .float-label { transition: all 0.3s cubic-bezier(0.65,0.05,0,1); }
     .float-label:focus-within { transform: translateY(-2px); box-shadow: var(--surface-glow-hover); }
+    /* The focus-within transform above creates a stacking context, which traps the suggestion
+       dropdown z-index inside this wrapper and lets later siblings paint over it. Lift the
+       wrapper itself instead, below the sticky header (z-50) and the bottom nav (z-40). */
+    .store-search-wrap { z-index: 30; }
 
     /* ===== NEON LINE ACCENTS (animated) ===== */
     @keyframes neonLineShift { 0%{background-position:0% 50%} 50%{background-position:100% 50%} 100%{background-position:0% 50%} }
