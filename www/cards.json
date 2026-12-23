@@ -1,179 +1,7 @@
 {
-  "dataVersion": 7,
-  "updated": "2026-12-01",
-  "note": "Rates re-verified against issuer sources for 63 of 94 cards, most recently on 1 December 2026; the rest still carry May 2026 figures. Six entries were removed earlier because they are not obtainable Singapore credit cards: DBS Multiplier (a savings account), RHB Shell and DBS Compass (Malaysian and Hong Kong products), and the GrabPay Card, NTUC Plus! Visa and SC Spree (all discontinued). Caps are stored as reward dollars per month; where a card uses one shared or quarterly pool, the note says so. Reward rates, caps and fees change often — always confirm current terms with the issuer before applying or spending.",
-  "signupBonuses": {
-    "dbs-live-fresh": {
-      "amt": 150,
-      "reqs": "Spend $800 in 60 days",
-      "type": "cash"
-    },
-    "dbs-altitude": {
-      "amt": 20000,
-      "reqs": "Spend $5k in 60 days",
-      "type": "miles"
-    },
-    "dbs-womans-world": {
-      "amt": 10000,
-      "reqs": "Spend $2k in 30 days",
-      "type": "miles"
-    },
-    "dbs-vantage": {
-      "amt": 45000,
-      "reqs": "Pay $650 fee",
-      "type": "miles"
-    },
-    "dbs-yuu-amex": {
-      "amt": 120,
-      "reqs": "Spend $500 in 30 days",
-      "type": "cash"
-    },
-    "posb-everyday": {
-      "amt": 150,
-      "reqs": "Spend $800 in 60 days",
-      "type": "cash"
-    },
-    "uob-one": {
-      "amt": 350,
-      "reqs": "Spend $1k × 3 months",
-      "type": "cash"
-    },
-    "uob-prvi-miles": {
-      "amt": 30000,
-      "reqs": "Spend $3k in 60 days",
-      "type": "miles"
-    },
-    "uob-ladys": {
-      "amt": 10000,
-      "reqs": "Spend $2k in 60 days",
-      "type": "miles"
-    },
-    "uob-evol": {
-      "amt": 150,
-      "reqs": "Spend $1k in 60 days",
-      "type": "cash"
-    },
-    "uob-visa-sig": {
-      "amt": 15000,
-      "reqs": "Spend $2k in 30 days",
-      "type": "miles"
-    },
-    "ocbc-365": {
-      "amt": 180,
-      "reqs": "Spend $1.6k in 60 days",
-      "type": "cash"
-    },
-    "ocbc-90n": {
-      "amt": 15000,
-      "reqs": "Spend $3k in 30 days",
-      "type": "miles"
-    },
-    "ocbc-rewards": {
-      "amt": 10000,
-      "reqs": "Spend $2k in 30 days",
-      "type": "miles"
-    },
-    "ocbc-voyage": {
-      "amt": 35000,
-      "reqs": "Pay $488 fee",
-      "type": "miles"
-    },
-    "citi-cashback": {
-      "amt": 200,
-      "reqs": "Spend $800 × 3 months",
-      "type": "cash"
-    },
-    "citi-rewards": {
-      "amt": 10000,
-      "reqs": "Spend $1k in 60 days",
-      "type": "miles"
-    },
-    "citi-premiermiles": {
-      "amt": 30000,
-      "reqs": "Spend $800 in 60 days",
-      "type": "miles"
-    },
-    "citi-prestige": {
-      "amt": 62500,
-      "reqs": "Pay $535 fee + spend $10k",
-      "type": "miles"
-    },
-    "hsbc-revolution": {
-      "amt": 150,
-      "reqs": "Spend $500 in 60 days",
-      "type": "cash"
-    },
-    "hsbc-live": {
-      "amt": 200,
-      "reqs": "Spend $800 in 60 days",
-      "type": "cash"
-    },
-    "hsbc-travelone": {
-      "amt": 30000,
-      "reqs": "Spend $800 in 30 days",
-      "type": "miles"
-    },
-    "hsbc-advance": {
-      "amt": 180,
-      "reqs": "Spend $600 × 3 months",
-      "type": "cash"
-    },
-    "sc-simply-cash": {
-      "amt": 138,
-      "reqs": "Spend $800 in 30 days",
-      "type": "cash"
-    },
-    "sc-smart": {
-      "amt": 150,
-      "reqs": "Spend $1.5k in 60 days",
-      "type": "cash"
-    },
-    "sc-journey": {
-      "amt": 30000,
-      "reqs": "Spend $1k in 60 days",
-      "type": "miles"
-    },
-    "sc-visa-inf": {
-      "amt": 35000,
-      "reqs": "Pay $588.50 fee",
-      "type": "miles"
-    },
-    "maybank-ff": {
-      "amt": 150,
-      "reqs": "Spend $600 in 30 days",
-      "type": "cash"
-    },
-    "maybank-horizon": {
-      "amt": 20000,
-      "reqs": "Spend $800 in 60 days",
-      "type": "miles"
-    },
-    "amex-kf-ascend": {
-      "amt": 32500,
-      "reqs": "Spend $3k in 90 days",
-      "type": "miles"
-    },
-    "amex-plt-reserve": {
-      "amt": 60000,
-      "reqs": "Spend $3k in 3 months",
-      "type": "miles"
-    },
-    "cimb-visa-sig": {
-      "amt": 150,
-      "reqs": "Spend $888 in 60 days",
-      "type": "cash"
-    },
-    "cimb-awsm": {
-      "amt": 100,
-      "reqs": "Spend $500 in 30 days",
-      "type": "cash"
-    },
-    "trust-card": {
-      "amt": 25,
-      "reqs": "First spend",
-      "type": "cash"
-    }
-  },
+  "dataVersion": 8,
+  "updated": "2026-12-23",
+  "note": "72 of 91 cards checked against issuer pages or comparison sites, most recently on 23 December 2026. The rest carry May 2026 figures. Fields: caps are S$ of reward per month (or per capPer); poolCap is one cap shared by all of them; pick is how many bonus categories the holder chooses; base is the rate when the minimum spend is missed.",
   "cards": [
     {
       "id": "dbs-live-fresh",
@@ -256,7 +84,7 @@
       "ct": "credit",
       "network": "VISA",
       "highlight": "4 mpd online",
-      "color": "linear-gradient(135deg,#8b5cf6,#a855f7)",
+      "color": "linear-gradient(135deg,#8357e7,#994ee1)",
       "rates": {
         "dining": 1.6,
         "groceries": 1.6,
@@ -315,8 +143,8 @@
       },
       "caps": {},
       "minSpend": 0,
-      "fee": "$194.40",
-      "verified": "2026-11-12"
+      "fee": "$196.20",
+      "verified": "2026-12-23"
     },
     {
       "id": "dbs-yuu-amex",
@@ -326,7 +154,7 @@
       "ct": "credit",
       "network": "AMEX",
       "highlight": "Up to 18% at yuu merchants",
-      "color": "linear-gradient(135deg,#e8272c,#ff4136)",
+      "color": "linear-gradient(135deg,#e1262b,#d4362d)",
       "rates": {
         "dining": 0.25,
         "groceries": 0.25,
@@ -357,7 +185,7 @@
       "ct": "credit",
       "network": "VISA",
       "highlight": "Up to 18% at yuu merchants",
-      "color": "linear-gradient(135deg,#cc0000,#e63333)",
+      "color": "linear-gradient(135deg,#cc0000,#d83030)",
       "rates": {
         "dining": 0.25,
         "groceries": 0.25,
@@ -421,7 +249,7 @@
       "ct": "credit",
       "network": "VISA",
       "highlight": "Takashimaya voucher rebates in-store",
-      "color": "linear-gradient(135deg,#8b6914,#c49b1a)",
+      "color": "linear-gradient(135deg,#8b6914,#8c6f13)",
       "rates": {
         "dining": 2,
         "groceries": 2,
@@ -443,8 +271,8 @@
       },
       "caps": {},
       "minSpend": 0,
-      "fee": "$194.40",
-      "verified": "2026-12-01"
+      "fee": "$196.20",
+      "verified": "2026-12-23"
     },
     {
       "id": "posb-everyday",
@@ -485,11 +313,14 @@
         "transport": 20,
         "telco": 30,
         "entertainment": 20,
-        "utilities": 30
+        "utilities": 30,
+        "online": 30,
+        "petrol": 30
       },
       "minSpend": 800,
       "fee": "$196.20",
-      "verified": "2026-11-12"
+      "verified": "2026-11-12",
+      "poolCap": 120
     },
     {
       "id": "uob-one",
@@ -505,8 +336,8 @@
         "groceries": 8,
         "online": 3.33,
         "transport": 3.33,
-        "contactless": 5,
-        "petrol": 5,
+        "contactless": 3.33,
+        "petrol": 3.33,
         "travel": 3.33,
         "entertainment": 3.33,
         "telco": 3.33,
@@ -517,7 +348,9 @@
         "dining": "10% at McDonald’s only; other dining earns the base 3.33%",
         "transport": "10% on Grab rides and SimplyGo only; all other transport earns the base 3.33%",
         "general": "Tiered: S$600/S$1,000/S$2,000 a month plus 10 transactions. Bonus cashback is one shared pool capped at S$120 a month.",
-        "online": "10% at Shopee Singapore only; other online earns the base 3.33%"
+        "online": "10% at Shopee Singapore only; other online earns the base 3.33%",
+        "groceries": "Up to 8% on groceries at the top spending tier",
+        "utilities": "Up to 4.33% on Singapore Power bills"
       },
       "conditions": {
         "dining": "10 transactions + S$600/mo minimum (tiered). Shared S$120/mo cap."
@@ -530,7 +363,9 @@
       },
       "minSpend": 600,
       "fee": "$196.20",
-      "verified": "2026-11-12"
+      "verified": "2026-12-23",
+      "poolCap": 120,
+      "base": 0
     },
     {
       "id": "uob-prvi-miles",
@@ -574,7 +409,7 @@
       "ct": "credit",
       "network": "VISA",
       "highlight": "4 mpd on one category you pick",
-      "color": "linear-gradient(135deg,#c2185b,#e91e63)",
+      "color": "linear-gradient(135deg,#c2185b,#db1c5d)",
       "rates": {
         "dining": 7.2,
         "groceries": 7.2,
@@ -605,7 +440,8 @@
       },
       "minSpend": 0,
       "fee": "$196.20",
-      "verified": "2026-11-12"
+      "verified": "2026-11-12",
+      "pick": 1
     },
     {
       "id": "uob-absolute",
@@ -646,7 +482,7 @@
       "ct": "credit",
       "network": "VISA",
       "highlight": "10% online + mobile contactless + streaming/telco/gym",
-      "color": "linear-gradient(135deg,#00b4d8,#0096c7)",
+      "color": "linear-gradient(135deg,#007d96,#007da6)",
       "rates": {
         "dining": 0.3,
         "groceries": 0.3,
@@ -680,7 +516,8 @@
       },
       "minSpend": 800,
       "fee": "$0",
-      "verified": "2026-11-12"
+      "verified": "2026-11-12",
+      "poolCap": 80
     },
     {
       "id": "uob-krisflyer",
@@ -723,7 +560,7 @@
       "ct": "credit",
       "network": "VISA",
       "highlight": "10X UNI$ on online + mobile contactless (cap $40 combined)",
-      "color": "linear-gradient(135deg,#8c8c8c,#b3b3b3)",
+      "color": "linear-gradient(135deg,#757575,#757575)",
       "rates": {
         "dining": 0.4,
         "groceries": 0.4,
@@ -763,7 +600,7 @@
       "ct": "credit",
       "network": "VISA",
       "highlight": "6% dining, groceries, transport & petrol",
-      "color": "linear-gradient(135deg,#e8eef4,#c8d6e5)",
+      "color": "linear-gradient(135deg,#707375,#6d747d)",
       "rates": {
         "dining": 6,
         "groceries": 6,
@@ -797,7 +634,8 @@
       },
       "minSpend": 800,
       "fee": "$196.20",
-      "verified": "2026-11-12"
+      "verified": "2026-11-12",
+      "poolCap": 160
     },
     {
       "id": "ocbc-frank",
@@ -874,28 +712,29 @@
       "type": "Cashback",
       "ct": "credit",
       "network": "VISA",
-      "highlight": "1.5% unlimited",
+      "highlight": "1.6% unlimited",
       "color": "linear-gradient(135deg,#0d0d0d,#262626)",
       "rates": {
-        "dining": 1.5,
-        "groceries": 1.5,
-        "online": 1.5,
-        "transport": 1.5,
-        "contactless": 1.5,
-        "petrol": 1.5,
-        "travel": 1.5,
-        "entertainment": 1.5,
-        "telco": 1.5,
-        "utilities": 1.5,
-        "general": 1.5
+        "dining": 1.6,
+        "groceries": 1.6,
+        "online": 1.6,
+        "transport": 1.6,
+        "contactless": 1.6,
+        "petrol": 1.6,
+        "travel": 1.6,
+        "entertainment": 1.6,
+        "telco": 1.6,
+        "utilities": 1.6,
+        "general": 1.6
       },
       "notes": {
-        "general": "1.5% unlimited cashback. No cap."
+        "general": "1.6% on eligible spend, with no minimum and no cap."
       },
       "conditions": {},
       "caps": {},
       "minSpend": 0,
-      "fee": "$0"
+      "fee": "$196.20",
+      "verified": "2026-12-23"
     },
     {
       "id": "ocbc-rewards",
@@ -905,7 +744,7 @@
       "ct": "credit",
       "network": "VISA",
       "highlight": "10X OCBC$ (~4 mpd) online + Watsons",
-      "color": "linear-gradient(135deg,#9b7ec8,#c4a5e0)",
+      "color": "linear-gradient(135deg,#8169a7,#806c92)",
       "rates": {
         "dining": 2,
         "groceries": 2,
@@ -941,7 +780,7 @@
       "ct": "credit",
       "network": "VISA",
       "highlight": "2.2 mpd overseas, 1.3 mpd local",
-      "color": "linear-gradient(135deg,#c4b0dc,#ddd0ec)",
+      "color": "linear-gradient(135deg,#7c6f8b,#787180)",
       "rates": {
         "dining": 2,
         "groceries": 1.6,
@@ -972,30 +811,31 @@
       "type": "Miles",
       "ct": "credit",
       "network": "VISA",
-      "highlight": "2.3 mpd overseas",
+      "highlight": "1.6 mpd local, 2.3 mpd overseas",
       "color": "linear-gradient(135deg,#0d0d14,#1a1a2e)",
       "rates": {
-        "dining": 2.5,
-        "groceries": 2.5,
-        "online": 2.5,
-        "transport": 2.5,
-        "contactless": 2.5,
-        "petrol": 2.5,
-        "travel": 4.2,
-        "entertainment": 2.5,
-        "telco": 2.5,
-        "utilities": 2.5,
-        "general": 2.5
+        "dining": 2.88,
+        "groceries": 2.88,
+        "online": 2.88,
+        "transport": 2.88,
+        "contactless": 2.88,
+        "petrol": 2.88,
+        "travel": 4.14,
+        "entertainment": 2.88,
+        "telco": 2.88,
+        "utilities": 2.88,
+        "general": 2.88
       },
       "notes": {
-        "travel": "2.3 VOYAGE Miles per $1 overseas (~4.2%)"
+        "general": "1.6 mpd on local spend, up to 2.3 mpd on foreign currency. By invitation."
       },
       "conditions": {
         "travel": "Premier banking required."
       },
       "caps": {},
       "minSpend": 0,
-      "fee": "$0 (Premier)"
+      "fee": "$0 (Premier)",
+      "verified": "2026-12-23"
     },
     {
       "id": "ocbc-nxt",
@@ -1005,7 +845,7 @@
       "ct": "credit",
       "network": "MC",
       "highlight": "1% cashback on $1k+",
-      "color": "linear-gradient(135deg,#d4880a,#e8a020)",
+      "color": "linear-gradient(135deg,#a16708,#9c6c16)",
       "rates": {
         "dining": 1,
         "groceries": 1,
@@ -1020,14 +860,29 @@
         "general": 1
       },
       "notes": {
-        "general": "1% cashback when monthly bill $1,000+"
+        "general": "1% from S$1,000 of monthly spend, capped at S$100 a month. Below that it earns 0.5%."
       },
       "conditions": {
         "general": "Min $1,000/mo spend. Interest-free instalments."
       },
-      "caps": {},
+      "caps": {
+        "dining": 100,
+        "groceries": 100,
+        "online": 100,
+        "transport": 100,
+        "contactless": 100,
+        "petrol": 100,
+        "travel": 100,
+        "entertainment": 100,
+        "telco": 100,
+        "utilities": 100,
+        "general": 100
+      },
       "minSpend": 1000,
-      "fee": "$0"
+      "fee": "$0",
+      "base": 0.5,
+      "poolCap": 100,
+      "verified": "2026-12-23"
     },
     {
       "id": "ocbc-great-eastern",
@@ -1052,16 +907,29 @@
         "general": 1.2
       },
       "notes": {
-        "general": "Up to 1.2% rebate on all spend"
+        "general": "1.2% from S$1,000 of monthly spend, capped at S$100 a month. Below that it earns 0.3%."
       },
       "conditions": {
         "general": "Cap $100/mo."
       },
       "caps": {
+        "dining": 100,
+        "groceries": 100,
+        "online": 100,
+        "transport": 100,
+        "contactless": 100,
+        "petrol": 100,
+        "travel": 100,
+        "entertainment": 100,
+        "telco": 100,
+        "utilities": 100,
         "general": 100
       },
-      "minSpend": 0,
-      "fee": "$0"
+      "minSpend": 1000,
+      "fee": "$0",
+      "base": 0.3,
+      "poolCap": 100,
+      "verified": "2026-12-23"
     },
     {
       "id": "ocbc-platinum",
@@ -1070,28 +938,29 @@
       "type": "Rewards",
       "ct": "credit",
       "network": "MC",
-      "highlight": "5 OCBC$ per $5",
+      "highlight": "1 OCBC$ per S$1",
       "color": "linear-gradient(135deg,#1a3a4a,#2a5a6a)",
       "rates": {
-        "dining": 1.8,
+        "dining": 0.4,
         "groceries": 0.4,
-        "online": 1.8,
+        "online": 0.4,
         "transport": 0.4,
         "contactless": 0.4,
         "petrol": 0.4,
-        "travel": 1.8,
-        "entertainment": 1.8,
+        "travel": 0.4,
+        "entertainment": 0.4,
         "telco": 0.4,
         "utilities": 0.4,
         "general": 0.4
       },
       "notes": {
-        "dining": "5 OCBC$ per $5 on dining, travel, entertainment (~1.8%)"
+        "general": "5 OCBC$ for every S$5 spent, with no bonus categories."
       },
       "conditions": {},
       "caps": {},
       "minSpend": 0,
-      "fee": "$194.40"
+      "fee": "$196.20",
+      "verified": "2026-12-23"
     },
     {
       "id": "ocbc-best-denki",
@@ -1134,31 +1003,30 @@
       "type": "Rewards",
       "ct": "credit",
       "network": "VISA",
-      "highlight": "15 OCBC$ SISTIC",
-      "color": "linear-gradient(135deg,#3a6a8c,#5a8aac)",
+      "highlight": "3X on event tickets",
+      "color": "linear-gradient(135deg,#3a6a8c,#4d7794)",
       "rates": {
-        "dining": 1,
+        "dining": 0.4,
         "groceries": 0.4,
-        "online": 1.8,
+        "online": 0.4,
         "transport": 0.4,
         "contactless": 0.4,
         "petrol": 0.4,
         "travel": 0.4,
-        "entertainment": 1.8,
+        "entertainment": 1.2,
         "telco": 0.4,
         "utilities": 0.4,
         "general": 0.4
       },
       "notes": {
-        "online": "15 OCBC$ per $5 on SISTIC (~1.8%)",
-        "entertainment": "Bonus on arts & entertainment"
+        "general": "1 OCBC$ per S$1, or 3 on ticket purchases."
       },
       "conditions": {
         "online": "SISTIC purchases."
       },
       "caps": {},
       "minSpend": 0,
-      "fee": "$194.40"
+      "fee": "$163.50"
     },
     {
       "id": "ocbc-premier-visa-inf",
@@ -1167,30 +1035,31 @@
       "type": "Miles",
       "ct": "credit",
       "network": "VISA",
-      "highlight": "28 OCBC$ per $5 overseas",
+      "highlight": "About 1.3 mpd local, 2.2 overseas",
       "color": "linear-gradient(135deg,#2a2a34,#404050)",
       "rates": {
-        "dining": 2.5,
-        "groceries": 2.5,
-        "online": 2.5,
-        "transport": 2.5,
-        "contactless": 2.5,
-        "petrol": 2.5,
-        "travel": 5,
-        "entertainment": 2.5,
-        "telco": 2.5,
-        "utilities": 2.5,
-        "general": 2.5
+        "dining": 2.3,
+        "groceries": 2.3,
+        "online": 2.3,
+        "transport": 2.3,
+        "contactless": 2.3,
+        "petrol": 2.3,
+        "travel": 4,
+        "entertainment": 2.3,
+        "telco": 2.3,
+        "utilities": 2.3,
+        "general": 2.3
       },
       "notes": {
-        "travel": "Accelerated OCBC$ on overseas spend. Any fuel savings quoted by the bank are pump discounts, not card rewards"
+        "general": "16 OCBC$ per S$5 locally and 28 per S$5 in foreign currency, about 1.3 and 2.2 mpd."
       },
       "conditions": {
         "travel": "Premier banking required."
       },
       "caps": {},
       "minSpend": 0,
-      "fee": "$0 (Premier)"
+      "fee": "$0 (Premier)",
+      "verified": "2026-12-23"
     },
     {
       "id": "citi-cashback",
@@ -1231,7 +1100,8 @@
       },
       "minSpend": 800,
       "fee": "$196.20",
-      "verified": "2026-11-12"
+      "verified": "2026-11-12",
+      "poolCap": 80
     },
     {
       "id": "citi-cashback-plus",
@@ -1302,7 +1172,8 @@
       },
       "minSpend": 0,
       "fee": "$196.20",
-      "verified": "2026-11-12"
+      "verified": "2026-11-12",
+      "poolCap": 72
     },
     {
       "id": "citi-smrt",
@@ -1373,7 +1244,8 @@
       },
       "caps": {},
       "minSpend": 0,
-      "fee": "$651.82"
+      "fee": "$651.82",
+      "verified": "2026-12-23"
     },
     {
       "id": "citi-premiermiles",
@@ -1383,7 +1255,7 @@
       "ct": "credit",
       "network": "VISA",
       "highlight": "2.2 mpd overseas, 1.2 mpd local — +10k miles on renewal",
-      "color": "linear-gradient(135deg,#5a5a5a,#808080)",
+      "color": "linear-gradient(135deg,#5a5a5a,#757575)",
       "rates": {
         "dining": 1.6,
         "groceries": 1.6,
@@ -1415,7 +1287,7 @@
       "ct": "credit",
       "network": "VISA",
       "highlight": "4 mpd on online + contactless — capped S$1,500 spend/mo",
-      "color": "linear-gradient(135deg,#8c9aad,#b8c4d4)",
+      "color": "linear-gradient(135deg,#6a7584,#6e757e)",
       "rates": {
         "dining": 7.2,
         "groceries": 1,
@@ -1445,7 +1317,8 @@
       },
       "minSpend": 0,
       "fee": "$0",
-      "verified": "2026-11-12"
+      "verified": "2026-11-12",
+      "poolCap": 72
     },
     {
       "id": "hsbc-live",
@@ -1455,7 +1328,7 @@
       "ct": "credit",
       "network": "VISA",
       "highlight": "Up to 5% dining, shopping & entertainment",
-      "color": "linear-gradient(135deg,#1a1a2e,#e63370)",
+      "color": "linear-gradient(135deg,#1a1a2e,#d83069)",
       "rates": {
         "dining": 5,
         "groceries": 0.3,
@@ -1478,14 +1351,15 @@
       },
       "caps": {
         "dining": 250,
-        "groceries": 250,
         "online": 250,
-        "transport": 250,
-        "entertainment": 250
+        "entertainment": 250,
+        "petrol": 250
       },
       "minSpend": 600,
       "fee": "$0",
-      "verified": "2026-11-12"
+      "verified": "2026-11-12",
+      "poolCap": 250,
+      "capPer": "quarter"
     },
     {
       "id": "hsbc-travelone",
@@ -1526,7 +1400,7 @@
       "type": "Miles",
       "ct": "credit",
       "network": "MC",
-      "highlight": "3 mpd overseas",
+      "highlight": "About 1.4 mpd local, 2.3 overseas",
       "color": "linear-gradient(135deg,#1a1a1a,#333333)",
       "rates": {
         "dining": 2.5,
@@ -1535,22 +1409,22 @@
         "transport": 2.5,
         "contactless": 2.5,
         "petrol": 2.5,
-        "travel": 5.4,
+        "travel": 4.1,
         "entertainment": 2.5,
         "telco": 2.5,
         "utilities": 2.5,
         "general": 2.5
       },
       "notes": {
-        "travel": "3 mpd overseas (~5.4%)",
-        "general": "1.4 mpd local"
+        "general": "About 1.4 mpd locally and 2.3 mpd in foreign currency when converted to KrisFlyer. Some partners give more."
       },
       "conditions": {
         "travel": "HSBC Premier banking required."
       },
       "caps": {},
       "minSpend": 0,
-      "fee": "$0 (Premier)"
+      "fee": "$0 (Premier)",
+      "verified": "2026-12-23"
     },
     {
       "id": "hsbc-advance",
@@ -1625,7 +1499,7 @@
       "ct": "credit",
       "network": "VISA",
       "highlight": "8-10% on selected dining, transport & streaming",
-      "color": "linear-gradient(135deg,#0072aa,#00a3cc)",
+      "color": "linear-gradient(135deg,#0072aa,#007c9b)",
       "rates": {
         "dining": 8,
         "groceries": 0.5,
@@ -1691,7 +1565,7 @@
       "ct": "credit",
       "network": "VISA",
       "highlight": "3 mpd online transport/grocery/food delivery (combined cap)",
-      "color": "linear-gradient(135deg,#0072aa,#339ec2)",
+      "color": "linear-gradient(135deg,#0072aa,#287c98)",
       "rates": {
         "dining": 5.4,
         "groceries": 5.4,
@@ -1730,33 +1604,34 @@
       "type": "Rewards",
       "ct": "credit",
       "network": "VISA",
-      "highlight": "10X rewards dining",
+      "highlight": "5X dining, 10X foreign currency",
       "color": "linear-gradient(135deg,#0072aa,#004d73)",
       "rates": {
-        "dining": 4,
+        "dining": 2,
         "groceries": 0.4,
-        "online": 4,
+        "online": 0.4,
         "transport": 0.4,
         "contactless": 0.4,
         "petrol": 0.4,
-        "travel": 0.4,
-        "entertainment": 4,
+        "travel": 4,
+        "entertainment": 0.4,
         "telco": 0.4,
         "utilities": 0.4,
         "general": 0.4
       },
       "notes": {
-        "dining": "10X rewards on dining & online (~4%)"
+        "general": "5 points per S$1 on dining in Singapore and 10 on foreign currency, up to 20,000 bonus points a year. Verso values a point at 0.4 cents."
       },
-      "conditions": {
-        "dining": "Cap 10,000 pts/mo."
-      },
+      "conditions": {},
       "caps": {
-        "dining": 40
+        "dining": 80,
+        "travel": 80
       },
       "minSpend": 0,
-      "fee": "$192.60",
-      "verified": "2026-11-12"
+      "fee": "$196.20",
+      "verified": "2026-12-23",
+      "poolCap": 80,
+      "capPer": "year"
     },
     {
       "id": "maybank-ff",
@@ -1766,7 +1641,7 @@
       "ct": "credit",
       "network": "VISA",
       "highlight": "Up to 8% on 5 selected categories (no weekend-only restriction)",
-      "color": "linear-gradient(135deg,#ffc629,#e6a800)",
+      "color": "linear-gradient(135deg,#8f6f17,#966e00)",
       "rates": {
         "dining": 8,
         "groceries": 6,
@@ -1796,7 +1671,8 @@
       },
       "minSpend": 800,
       "fee": "$196.20",
-      "verified": "2026-11-12"
+      "verified": "2026-11-12",
+      "pick": 5
     },
     {
       "id": "maybank-horizon",
@@ -1838,7 +1714,7 @@
       "ct": "credit",
       "network": "VISA",
       "highlight": "1% flat, no cap",
-      "color": "linear-gradient(135deg,#ffc629,#33a853)",
+      "color": "linear-gradient(135deg,#8f6f17,#288441)",
       "rates": {
         "dining": 1,
         "groceries": 1,
@@ -1932,7 +1808,7 @@
       "ct": "credit",
       "network": "AMEX",
       "highlight": "1.3 KF mpd on all spend",
-      "color": "linear-gradient(135deg,#006fcf,#3399ff)",
+      "color": "linear-gradient(135deg,#006fcf,#2774c2)",
       "rates": {
         "dining": 2.3,
         "groceries": 2.3,
@@ -1999,7 +1875,7 @@
       "ct": "credit",
       "network": "AMEX",
       "highlight": "5X MR points dining",
-      "color": "linear-gradient(135deg,#c0c0c0,#e8e8e8)",
+      "color": "linear-gradient(135deg,#727272,#737373)",
       "rates": {
         "dining": 5,
         "groceries": 2,
@@ -2101,7 +1977,7 @@
       "ct": "credit",
       "network": "VISA",
       "highlight": "6% Sheng Siong",
-      "color": "linear-gradient(135deg,#c41e1e,#228b22)",
+      "color": "linear-gradient(135deg,#c41e1e,#218721)",
       "rates": {
         "dining": 1,
         "groceries": 6,
@@ -2130,38 +2006,6 @@
       "verified": "2026-11-12"
     },
     {
-      "id": "boc-lazcard",
-      "name": "LazCard",
-      "bank": "Bank of China",
-      "type": "Cashback",
-      "ct": "credit",
-      "network": "VISA",
-      "highlight": "6% Lazada",
-      "color": "linear-gradient(135deg,#0f146d,#3f44b5)",
-      "rates": {
-        "dining": 1,
-        "groceries": 1,
-        "online": 0.3,
-        "transport": 1,
-        "contactless": 1,
-        "petrol": 1,
-        "travel": 1,
-        "entertainment": 1,
-        "telco": 1,
-        "utilities": 1,
-        "general": 0.3
-      },
-      "notes": {
-        "online": "6% on Lazada only, capped at S$20 a month; other online spend earns the base 0.3%"
-      },
-      "conditions": {
-        "online": "Lazada only. Cap $20."
-      },
-      "caps": {},
-      "minSpend": 0,
-      "fee": "$0"
-    },
-    {
       "id": "trust-card",
       "name": "Freedom Credit Card",
       "bank": "Trust Bank",
@@ -2184,11 +2028,9 @@
         "general": 1
       },
       "notes": {
-        "general": "Renamed Trust Freedom. You pick ONE reward mode per quarter. Bonus cashback applies to ONE preferred category and is capped at S$250 per quarter; the 15% tier needs S$2,000 monthly spend. Unlimited mode is 1.5% local instead."
+        "general": "You choose one bonus category each quarter. The 15% tier needs S$2,000 of spend a month; the unlimited mode pays 1.5% on local spend instead."
       },
-      "conditions": {
-        "dining": "One preferred category only. Cap S$250 per quarter."
-      },
+      "conditions": {},
       "caps": {
         "groceries": 250,
         "dining": 250,
@@ -2199,7 +2041,9 @@
       },
       "minSpend": 2000,
       "fee": "$0",
-      "verified": "2026-11-12"
+      "verified": "2026-11-12",
+      "pick": 1,
+      "capPer": "quarter"
     },
     {
       "id": "gxs-flexicard",
@@ -2271,7 +2115,7 @@
       "ct": "debit",
       "network": "UP",
       "highlight": "11% savings in China",
-      "color": "linear-gradient(135deg,#b0b8c4,#d4dbe4)",
+      "color": "linear-gradient(135deg,#6f757c,#707478)",
       "rates": {
         "dining": 0.3,
         "groceries": 0.3,
@@ -2303,7 +2147,7 @@
       "ct": "debit",
       "network": "VISA",
       "highlight": "Takashimaya voucher rebates in-store",
-      "color": "linear-gradient(135deg,#e8ddd0,#f0e8dc)",
+      "color": "linear-gradient(135deg,#77716a,#77736d)",
       "rates": {
         "dining": 0.3,
         "groceries": 0.3,
@@ -2366,7 +2210,7 @@
       "ct": "debit",
       "network": "MC",
       "highlight": "Up to 9% rebates",
-      "color": "linear-gradient(135deg,#f0e8e0,#e8d8cc)",
+      "color": "linear-gradient(135deg,#77736f,#7a726c)",
       "rates": {
         "dining": 1,
         "groceries": 1,
@@ -2426,7 +2270,7 @@
       "ct": "debit",
       "network": "VISA",
       "highlight": "Up to 1% cashback",
-      "color": "linear-gradient(135deg,#0047ab,#3b82f6)",
+      "color": "linear-gradient(135deg,#0047ab,#3370d3)",
       "rates": {
         "dining": 1,
         "groceries": 1,
@@ -2485,7 +2329,8 @@
       },
       "minSpend": 300,
       "fee": "$0",
-      "verified": "2026-12-01"
+      "verified": "2026-12-01",
+      "base": 0
     },
     {
       "id": "ocbc-debit",
@@ -2495,7 +2340,7 @@
       "ct": "debit",
       "network": "VISA",
       "highlight": "Up to 1% cashback",
-      "color": "linear-gradient(135deg,#d0dbe8,#e8eef4)",
+      "color": "linear-gradient(135deg,#6e747a,#707375)",
       "rates": {
         "dining": 1,
         "groceries": 1,
@@ -2525,7 +2370,7 @@
       "ct": "debit",
       "network": "VISA",
       "highlight": "Up to 1% cashback",
-      "color": "linear-gradient(135deg,#2563eb,#3b82f6)",
+      "color": "linear-gradient(135deg,#2563eb,#3370d3)",
       "rates": {
         "dining": 1,
         "groceries": 1,
@@ -2619,7 +2464,7 @@
       "ct": "debit",
       "network": "VISA",
       "highlight": "0.5% cashback",
-      "color": "linear-gradient(135deg,#4f46e5,#6366f1)",
+      "color": "linear-gradient(135deg,#4f46e5,#6063ea)",
       "rates": {
         "dining": 0.5,
         "groceries": 0.5,
@@ -2642,41 +2487,6 @@
       "fee": "$0"
     },
     {
-      "id": "shopback-visa",
-      "name": "ShopBack Card",
-      "bank": "ShopBack",
-      "type": "Cashback",
-      "ct": "debit",
-      "network": "VISA",
-      "highlight": "Up to 5% ShopBack",
-      "color": "linear-gradient(135deg,#ff4747,#ff6b35)",
-      "rates": {
-        "dining": 1,
-        "groceries": 1,
-        "online": 3,
-        "transport": 3,
-        "contactless": 1,
-        "petrol": 1,
-        "travel": 1,
-        "entertainment": 1,
-        "telco": 1,
-        "utilities": 1,
-        "general": 1
-      },
-      "notes": {
-        "online": "Up to 5% on selected merchants"
-      },
-      "conditions": {
-        "online": "Rates change monthly."
-      },
-      "caps": {
-        "online": 10,
-        "transport": 10
-      },
-      "minSpend": 0,
-      "fee": "$0"
-    },
-    {
       "id": "youtrip",
       "name": "YouTrip Card",
       "bank": "YouTrip",
@@ -2684,7 +2494,7 @@
       "ct": "debit",
       "network": "MC",
       "highlight": "0% FX fee, wholesale rates",
-      "color": "linear-gradient(135deg,#5046e5,#7c6bf5)",
+      "color": "linear-gradient(135deg,#5046e5,#7162e0)",
       "rates": {
         "dining": 0,
         "groceries": 0,
@@ -2746,7 +2556,7 @@
       "ct": "debit",
       "network": "VISA",
       "highlight": "Low-cost currency conversion",
-      "color": "linear-gradient(135deg,#9fe870,#37d39a)",
+      "color": "linear-gradient(135deg,#567e3d,#22825f)",
       "rates": {
         "dining": 0,
         "groceries": 0,
@@ -2777,7 +2587,7 @@
       "ct": "debit",
       "network": "VISA",
       "highlight": "0.5% + savings",
-      "color": "linear-gradient(135deg,#ff5c35,#e64a19)",
+      "color": "linear-gradient(135deg,#c8482a,#cc4216)",
       "rates": {
         "dining": 0.5,
         "groceries": 0.5,
@@ -2838,7 +2648,7 @@
       "ct": "debit",
       "network": "VISA",
       "highlight": "Passes rewards through to your linked card",
-      "color": "linear-gradient(135deg,#6d28d9,#a855f7)",
+      "color": "linear-gradient(135deg,#6d28d9,#994ee1)",
       "rates": {
         "dining": 0,
         "groceries": 0,
@@ -2906,7 +2716,7 @@
       "ct": "credit",
       "network": "MC",
       "highlight": "1% unlimited on dining, online & telco",
-      "color": "linear-gradient(135deg,#7a0019,#ff4060)",
+      "color": "linear-gradient(135deg,#7a0019,#d43550)",
       "rates": {
         "dining": 1,
         "groceries": 0.2,
@@ -2960,38 +2770,6 @@
       "minSpend": 1000,
       "fee": "$0",
       "verified": "2026-11-12"
-    },
-    {
-      "id": "dbs-treasures-visa",
-      "name": "Treasures Visa",
-      "bank": "DBS",
-      "type": "Miles",
-      "ct": "credit",
-      "network": "VISA",
-      "highlight": "2 mpd all spend",
-      "color": "linear-gradient(135deg,#1a1a2e,#2a2a44)",
-      "rates": {
-        "dining": 3.6,
-        "groceries": 3.6,
-        "online": 3.6,
-        "transport": 3.6,
-        "contactless": 3.6,
-        "petrol": 3.6,
-        "travel": 3.6,
-        "entertainment": 3.6,
-        "telco": 3.6,
-        "utilities": 3.6,
-        "general": 3.6
-      },
-      "notes": {
-        "general": "2 mpd on all spend (~3.6%)"
-      },
-      "conditions": {
-        "general": "DBS Treasures banking required."
-      },
-      "caps": {},
-      "minSpend": 0,
-      "fee": "$0 (Treasures)"
     },
     {
       "id": "uob-visa-sig",
@@ -3071,31 +2849,47 @@
       "id": "maybank-platinum-visa",
       "name": "Platinum Visa Card",
       "bank": "Maybank",
-      "type": "Rewards",
+      "type": "Cashback",
       "ct": "credit",
       "network": "VISA",
-      "highlight": "5X TREATS points",
-      "color": "linear-gradient(135deg,#ffc629,#cc9e00)",
+      "highlight": "3.33% on local spend",
+      "color": "linear-gradient(135deg,#8f6f17,#8e6e00)",
       "rates": {
-        "dining": 2,
-        "groceries": 0.4,
-        "online": 2,
-        "transport": 0.4,
-        "contactless": 0.4,
-        "petrol": 0.4,
-        "travel": 2,
-        "entertainment": 2,
-        "telco": 0.4,
-        "utilities": 0.4,
-        "general": 0.4
+        "dining": 3.33,
+        "groceries": 3.33,
+        "online": 3.33,
+        "transport": 3.33,
+        "contactless": 3.33,
+        "petrol": 3.33,
+        "travel": 3.33,
+        "entertainment": 3.33,
+        "telco": 3.33,
+        "utilities": 3.33,
+        "general": 3.33
       },
       "notes": {
-        "dining": "5X TREATS points on dining, travel, entertainment (~2%)"
+        "general": "3.33% if you spend at least S$300 every month of the quarter, capped at S$30 a quarter. Higher monthly spend unlocks a higher cap."
       },
       "conditions": {},
-      "caps": {},
-      "minSpend": 0,
-      "fee": "$0"
+      "caps": {
+        "dining": 30,
+        "groceries": 30,
+        "online": 30,
+        "transport": 30,
+        "contactless": 30,
+        "petrol": 30,
+        "travel": 30,
+        "entertainment": 30,
+        "telco": 30,
+        "utilities": 30,
+        "general": 30
+      },
+      "minSpend": 300,
+      "fee": "$0",
+      "base": 0,
+      "poolCap": 30,
+      "capPer": "quarter",
+      "verified": "2026-12-23"
     },
     {
       "id": "cimb-debit",
@@ -3199,7 +2993,7 @@
       "ct": "debit",
       "network": "VISA",
       "highlight": "5% Save Up",
-      "color": "linear-gradient(135deg,#ffc629,#b38a00)",
+      "color": "linear-gradient(135deg,#8f6f17,#917000)",
       "rates": {
         "dining": 0.3,
         "groceries": 0.3,
@@ -3249,7 +3043,7 @@
       "caps": {},
       "minSpend": 0,
       "fee": "$0",
-      "color": "linear-gradient(135deg,#FF6B35,#F7931E)",
+      "color": "linear-gradient(135deg,#c25128,#a66314)",
       "verified": "2026-11-12"
     },
     {
@@ -3319,7 +3113,8 @@
       "minSpend": 0,
       "fee": "$414.20",
       "color": "linear-gradient(135deg,#1A1A1A,#4A4A4A)",
-      "verified": "2026-11-12"
+      "verified": "2026-11-12",
+      "pick": 2
     },
     {
       "id": "uob-krisflyer-debit",

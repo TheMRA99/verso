@@ -13,8 +13,7 @@ function fail(msg) { console.error('bundle-data: ' + msg); process.exit(2); }
 var data;
 try { data = JSON.parse(fs.readFileSync(path.join(root, 'cards.json'), 'utf8')); }
 catch (e) { fail('cannot read cards.json: ' + e.message); }
-if (!data || typeof data.signupBonuses !== 'object' || data.signupBonuses === null || Array.isArray(data.signupBonuses)) fail('cards.json: signupBonuses must be an object');
-if (!Array.isArray(data.cards) || !data.cards.length) fail('cards.json: cards must be a non-empty array');
+if (!data || !Array.isArray(data.cards) || !data.cards.length) fail('cards.json: cards must be a non-empty array');
 if (typeof data.dataVersion !== 'number' || data.dataVersion % 1 !== 0) fail('cards.json: dataVersion must be an integer');
 if (typeof data.updated !== 'string' || !/^\d{4}-\d{2}-\d{2}$/.test(data.updated)) fail('cards.json: updated must be YYYY-MM-DD');
 
@@ -55,7 +54,6 @@ function replaceLiteral(name, opener, value) {
   html = html.slice(0, start) + json + html.slice(end);
 }
 
-replaceLiteral('SIGNUP_BONUSES', '{', data.signupBonuses);
 replaceLiteral('CARDS_DB', '[', data.cards);
 
 var verRe = /(var BUNDLED_DATA_VERSION=)\d+(;)/;
@@ -67,7 +65,7 @@ if (!dateRe.test(html)) fail("marker not found: cardsDataUpdated=V.ref('YYYY-MM-
 html = html.replace(dateRe, function (_, a, b) { return a + data.updated + b; });
 
 var changed = html !== original;
-var summary = data.cards.length + ' cards, ' + Object.keys(data.signupBonuses).length + ' signup bonuses, dataVersion ' + data.dataVersion + ', updated ' + data.updated;
+var summary = data.cards.length + ' cards, dataVersion ' + data.dataVersion + ', updated ' + data.updated;
 if (checkOnly) {
   console.log('bundle-data --check: ' + (changed ? 'OUT OF SYNC' : 'in sync') + ' (' + summary + ')');
   process.exit(changed ? 1 : 0);

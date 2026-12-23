@@ -10,6 +10,10 @@ A single-file Vue 3 PWA (`index.html`), fully offline after first visit, hosted 
 3. Run `npm run build` (compiles CSS, syncs the data embedded in `index.html`, copies to `www/`, runs `cap copy android`).
 4. Commit and push.
 
+Optional card fields: `pick` (how many bonus categories the holder chooses), `poolCap` (one cap shared by all categories), `capPer` (`quarter` or `year`, default month), `base` (rate when the minimum spend is missed), `verified` (date checked).
+
+`npm test` checks the data is in sync and the reward maths matches hand-worked figures. Every screen that shows money must go through `scoreCard` or `allocate`.
+
 `npm run bundle-data -- --check` reports whether `index.html` is in sync with `cards.json`.
 
 ## Rebuild CSS

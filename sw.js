@@ -1,4 +1,4 @@
-var CACHE = 'verso-v16';
+var CACHE = 'verso-v17';
 var URLS = ['./', './index.html', './assets/tailwind.css', './fonts/fonts.css', './fonts/inter-latin.woff2', './fonts/sora-latin.woff2', './vendor/vue.global.prod.js', './cards.json', './manifest.webmanifest', './privacy.html', './terms.html', './favicon.png', './apple-touch-icon.png', './icons/icon-192.png', './icons/icon-512.png', './makers-mark.png'];
 
 self.addEventListener('install', function(e) {
@@ -61,9 +61,9 @@ self.addEventListener('fetch', function(e) {
     e.respondWith(networkFirst(req, './index.html', 3000));
     return;
   }
-  // Card data: always try fresh, fall back to cache.
-  if (url.pathname.slice(-10) === 'cards.json') {
-    e.respondWith(networkFirst(req, null, 0));
+  // Card data and the stylesheet must match the page, so try fresh and fall back to cache.
+  if (/\/(cards\.json|tailwind\.css)$/.test(url.pathname)) {
+    e.respondWith(networkFirst(req, null, 3000));
     return;
   }
   // Everything else: cache first, refresh in the background.
