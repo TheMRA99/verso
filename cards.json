@@ -1,7 +1,7 @@
 {
-  "dataVersion": 6,
-  "updated": "2026-11-12",
-  "note": "Rates re-verified against issuer sources on 12 November 2026 for 56 of 94 cards; the rest still carry May 2026 figures. Six entries were removed in this pass because they are not obtainable Singapore credit cards: DBS Multiplier (a savings account), RHB Shell and DBS Compass (Malaysian and Hong Kong products), and the GrabPay Card, NTUC Plus! Visa and SC Spree (all discontinued). Caps are stored as reward dollars per month; where a card uses one shared or quarterly pool, the note says so. Reward rates, caps and fees change often — always confirm current terms with the issuer before applying or spending.",
+  "dataVersion": 7,
+  "updated": "2026-12-01",
+  "note": "Rates re-verified against issuer sources for 63 of 94 cards, most recently on 1 December 2026; the rest still carry May 2026 figures. Six entries were removed earlier because they are not obtainable Singapore credit cards: DBS Multiplier (a savings account), RHB Shell and DBS Compass (Malaysian and Hong Kong products), and the GrabPay Card, NTUC Plus! Visa and SC Spree (all discontinued). Caps are stored as reward dollars per month; where a card uses one shared or quarterly pool, the note says so. Reward rates, caps and fees change often — always confirm current terms with the issuer before applying or spending.",
   "signupBonuses": {
     "dbs-live-fresh": {
       "amt": 150,
@@ -420,7 +420,7 @@
       "type": "Cashback",
       "ct": "credit",
       "network": "VISA",
-      "highlight": "5% Takashimaya",
+      "highlight": "Takashimaya voucher rebates in-store",
       "color": "linear-gradient(135deg,#8b6914,#c49b1a)",
       "rates": {
         "dining": 2,
@@ -433,19 +433,18 @@
         "entertainment": 2,
         "telco": 0.3,
         "utilities": 0.3,
-        "general": 5
+        "general": 0.3
       },
       "notes": {
-        "general": "5% at Takashimaya"
+        "general": "Rebates are paid as Takashimaya vouchers, not cashback, and the headline rate applies at Takashimaya Department Store and participating Shopping Centre stores. Other spend earns the base rate."
       },
       "conditions": {
         "general": "Takashimaya only."
       },
-      "caps": {
-        "general": 25
-      },
+      "caps": {},
       "minSpend": 0,
-      "fee": "$194.40"
+      "fee": "$194.40",
+      "verified": "2026-12-01"
     },
     {
       "id": "posb-everyday",
@@ -564,7 +563,8 @@
       },
       "caps": {},
       "minSpend": 0,
-      "fee": "$261.60"
+      "fee": "$261.60",
+      "verified": "2026-12-01"
     },
     {
       "id": "uob-ladys",
@@ -1256,12 +1256,13 @@
         "general": 1.6
       },
       "notes": {
-        "general": "1.6% unlimited cashback"
+        "general": "Flat 1.6% on eligible spend with no minimum and no cap. Annual fee waived for the first year."
       },
       "conditions": {},
       "caps": {},
       "minSpend": 0,
-      "fee": "$0"
+      "fee": "$196.20",
+      "verified": "2026-12-01"
     },
     {
       "id": "citi-rewards",
@@ -1836,34 +1837,29 @@
       "type": "Cashback",
       "ct": "credit",
       "network": "VISA",
-      "highlight": "3.33% online",
+      "highlight": "1% flat, no cap",
       "color": "linear-gradient(135deg,#ffc629,#33a853)",
       "rates": {
-        "dining": 0.3,
-        "groceries": 0.3,
-        "online": 3.33,
-        "transport": 0.3,
-        "contactless": 0.3,
-        "petrol": 0.3,
-        "travel": 0.3,
-        "entertainment": 3.33,
-        "telco": 3.33,
-        "utilities": 0.3,
-        "general": 0.3
+        "dining": 1,
+        "groceries": 1,
+        "online": 1,
+        "transport": 1,
+        "contactless": 1,
+        "petrol": 1,
+        "travel": 1,
+        "entertainment": 1,
+        "telco": 1,
+        "utilities": 1,
+        "general": 1
       },
       "notes": {
-        "online": "3.33% online, entertainment, telco"
+        "general": "Student card for tertiary students aged 18 to 30. Flat 1% rebate on retail spend, no cap and no minimum spend. Annual fee waived if the card is used at least once a quarter."
       },
-      "conditions": {
-        "online": "Min $300/mo. Cap $20."
-      },
-      "caps": {
-        "online": 20,
-        "entertainment": 20,
-        "telco": 20
-      },
-      "minSpend": 300,
-      "fee": "$0"
+      "conditions": {},
+      "caps": {},
+      "minSpend": null,
+      "fee": "$21.80",
+      "verified": "2026-12-01"
     },
     {
       "id": "amex-true-cb",
@@ -1893,7 +1889,8 @@
       "conditions": {},
       "caps": {},
       "minSpend": 0,
-      "fee": "$174.40"
+      "fee": "$174.40",
+      "verified": "2026-12-01"
     },
     {
       "id": "amex-kf-ascend",
@@ -2305,7 +2302,7 @@
       "type": "Cashback",
       "ct": "debit",
       "network": "VISA",
-      "highlight": "3% Takashimaya vouchers",
+      "highlight": "Takashimaya voucher rebates in-store",
       "color": "linear-gradient(135deg,#e8ddd0,#f0e8dc)",
       "rates": {
         "dining": 0.3,
@@ -2318,17 +2315,18 @@
         "entertainment": 0.3,
         "telco": 0.3,
         "utilities": 0.3,
-        "general": 3
+        "general": 0.3
       },
       "notes": {
-        "general": "3% voucher rebates at Takashimaya"
+        "general": "Rebates are paid as Takashimaya vouchers earned at Takashimaya stores, not as cashback on general spend."
       },
       "conditions": {
         "general": "Takashimaya only. 10% during sale events."
       },
       "caps": {},
       "minSpend": 0,
-      "fee": "$0"
+      "fee": "$0",
+      "verified": "2026-12-01"
     },
     {
       "id": "dbs-safra-debit",
@@ -2461,32 +2459,33 @@
       "type": "Cashback",
       "ct": "debit",
       "network": "MC",
-      "highlight": "Up to 3% cashback",
+      "highlight": "Up to 4% at selected merchants",
       "color": "linear-gradient(135deg,#003d82,#1a5fa6)",
       "rates": {
-        "dining": 3,
-        "groceries": 3,
-        "online": 3,
-        "transport": 3,
-        "contactless": 3,
-        "petrol": 3,
-        "travel": 3,
-        "entertainment": 3,
-        "telco": 3,
-        "utilities": 3,
-        "general": 3
+        "dining": 2,
+        "groceries": 2,
+        "online": 2,
+        "transport": 2,
+        "contactless": 2,
+        "petrol": 2,
+        "travel": 2,
+        "entertainment": 2,
+        "telco": 2,
+        "utilities": 2,
+        "general": 2
       },
       "notes": {
-        "general": "Up to 3% cashback on all spend"
+        "general": "Tiered: 2% from S$300 of monthly spend, 4% from S$600, and the highest rates apply at selected merchants only. Cashback is capped at S$30 a month."
       },
       "conditions": {
         "general": "Min $500/mo spend + salary credit."
       },
       "caps": {
-        "general": 50
+        "general": 30
       },
-      "minSpend": 500,
-      "fee": "$0"
+      "minSpend": 300,
+      "fee": "$0",
+      "verified": "2026-12-01"
     },
     {
       "id": "ocbc-debit",
